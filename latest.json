@@ -1,8 +1,8 @@
 {
- "version": "2.17.1",
- "url": "updates/2.17.1/PhotoPrep-2.17.1-update.exe",
- "sha256": "31ef83c5dae7314852baf6a7b6531ed01e15056f25a0213daa971b9ded4d7559",
- "size": 44091392,
+ "version": "2.17.3",
+ "url": "updates/2.17.3/PhotoPrep-2.17.3-update.exe",
+ "sha256": "7db9d49f8ad3b5d1f03d489beb515eabc82167a876007b78562c716f33682f8f",
+ "size": 44101120,
  "kind": "app",
- "notes": "Edit: Ctrl+Z / Ctrl+Y undo and redo; the next photo is ready before you get to it. Export and prints about 22% faster, and big batches use two engines on PCs with the cores and memory for it. The graphics card is checked per AI model. Send logs now shows how long things take and carries the eye-check examples staff answered. A photo removed from the folder while open no longer causes an error."
+ "notes": "Group Photos uses about half the memory (no more running out on 8 GB PCs); Edit keeps less in memory when exporting and printing. Prep warns when the camera is set to a large photo size. Eye-check examples in Send logs are sealed so only the owner can open them. Safer with unplugged drives, odd files and damaged templates."
 }
