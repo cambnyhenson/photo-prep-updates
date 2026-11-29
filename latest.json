@@ -1,8 +1,8 @@
 {
- "version": "2.16.12",
- "url": "updates/2.16.12/PhotoPrep-2.16.12-update.exe",
- "sha256": "4b9f38ef17b91995cf1ee244825c841787457246efeb9bc7e7fb7397ae7d8a46",
- "size": 44413440,
+ "version": "2.17.1",
+ "url": "updates/2.17.1/PhotoPrep-2.17.1-update.exe",
+ "sha256": "31ef83c5dae7314852baf6a7b6531ed01e15056f25a0213daa971b9ded4d7559",
+ "size": 44091392,
  "kind": "app",
- "notes": "Fixed copies aren't corrected twice: a photo saved over its Prepped file (for example a ChatGPT eyes fix) gets Auto Brightness and Auto White Balance turned off, its eye warning cleared, and a 'fixed copy' tag. Prep redoing it puts it back to normal."
+ "notes": "Edit: Ctrl+Z / Ctrl+Y undo and redo; the next photo is ready before you get to it. Export and prints about 22% faster, and big batches use two engines on PCs with the cores and memory for it. The graphics card is checked per AI model. Send logs now shows how long things take and carries the eye-check examples staff answered. A photo removed from the folder while open no longer causes an error."
 }
