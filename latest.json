@@ -1,8 +1,52 @@
 {
- "version": "2.18.0",
- "url": "updates/2.18.0/PhotoPrep-2.18.0-update.exe",
- "sha256": "666a66cc61f6a748178ecbb2571e617b25d49bd0f79d3f638401674fabca6357",
- "size": 44512768,
+ "version": "2.19.0",
+ "url": "updates/2.19.0/PhotoPrep-2.19.0-update.exe",
+ "sha256": "f3310dbb916515d575294756b08d35faa10abbb1a02e3769b3fd7bee3158c610",
+ "size": 3278848,
  "kind": "app",
- "notes": "SD card recovery is built in: the SD RECOVERY button at the top of every screen, or the SD Card Recovery tile on the start screen (Windows asks for permission, then the recovery window opens). Updates wait while it's open. The Meet and Greet camera choices fit on small screens."
+ "notes": "SD recovery opens as its own screen like a mode; Windows asks permission once, at Start recovery. Updates are about 3 MB: the AI models download only when they change.",
+ "models": [
+  {
+   "name": "eye_face_mesh.onnx",
+   "path": "models/5cfef0c8ea00cc19/eye_face_mesh.onnx",
+   "sha256": "5cfef0c8ea00cc195118df86f06d879464d3fd9eac13aafde0ad6aa50ccf3255",
+   "size": 2429024
+  },
+  {
+   "name": "eye_iris.onnx",
+   "path": "models/3cf63b425566510b/eye_iris.onnx",
+   "sha256": "3cf63b425566510b3071715b317ea847ad37dae111225b4895a137edc7315f2f",
+   "size": 2627254
+  },
+  {
+   "name": "eye_face_v2.onnx",
+   "path": "models/0c5189ced8dbaa41/eye_face_v2.onnx",
+   "sha256": "0c5189ced8dbaa41ec5783ee51e6ce594d1de0096e624c0f5be9d2c1baa4f225",
+   "size": 4920995
+  },
+  {
+   "name": "eye_blink.onnx",
+   "path": "models/8eb9c820ff4a2590/eye_blink.onnx",
+   "sha256": "8eb9c820ff4a2590787016dea02ff80ac3bf0e80cbcb540eb49b90b631bfe55e",
+   "size": 1883792
+  },
+  {
+   "name": "xtreme_person.onnx",
+   "path": "models/1e10fd49432e426a/xtreme_person.onnx",
+   "sha256": "1e10fd49432e426abb8d4245c3d6404c93c2fb9a48b36582c37d5cb49fb730e2",
+   "size": 14578236
+  },
+  {
+   "name": "xtreme_person_b.onnx",
+   "path": "models/dc266617bf67272e/xtreme_person_b.onnx",
+   "sha256": "dc266617bf67272ecf1d61526103e79ebb3087e05a7e419c0471a8dc5dcff3e3",
+   "size": 14578236
+  },
+  {
+   "name": "redeye.onnx",
+   "path": "models/29ec9632ac6fd751/redeye.onnx",
+   "sha256": "29ec9632ac6fd75105f22aa67a595f28b201ca7730cfd32fc308d8cc49fa793f",
+   "size": 245043
+  }
+ ]
 }
