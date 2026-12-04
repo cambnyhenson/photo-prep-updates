@@ -1,10 +1,10 @@
 {
- "version": "2.19.0",
- "url": "updates/2.19.0/PhotoPrep-2.19.0-update.exe",
- "sha256": "f3310dbb916515d575294756b08d35faa10abbb1a02e3769b3fd7bee3158c610",
- "size": 3278848,
+ "version": "2.20.0",
+ "url": "updates/2.20.0/PhotoPrep-2.20.0-update.exe",
+ "sha256": "6f7c5e76aa514c6a256e529bfd4526be21a2230e35186b3f764bc85317c151ef",
+ "size": 3298304,
  "kind": "app",
- "notes": "SD recovery opens as its own screen like a mode; Windows asks permission once, at Start recovery. Updates are about 3 MB: the AI models download only when they change.",
+ "notes": "Photo Prep picks out the photos X-treme's person model was least sure of and sends them to the owner, locked, for training. Staff do nothing; the Model link in the footer switches it off.",
  "models": [
   {
    "name": "eye_face_mesh.onnx",
